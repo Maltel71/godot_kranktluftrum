@@ -23,8 +23,9 @@ Left out on purpose: `669617__gl1tchdotexe__explosion.mp3` is **CC BY-NC 4.0** (
 The original earshot versions of the replaced sounds are kept in `tools/sfx_earshot/`.
 
 ## Music (`godot-krankluftrum/audio/music/`)
-- theme.ogg: Malte, "Brummor och tas" (Airplane_Malte `Assets/Audio/BrummorOchTas.mp3`, -6 dB). Plays for every track that has no own file. **Confirm Malte made it himself.**
+- theme.ogg: "Big Band Swing Instrumental" (`big-band-swing-instrumental-1123-223354.mp3`), the track Malte used in every level of the Unity version (`Maltel71/Kr-nktLuftrum`, Assets/Audio). File name matches Pixabay's pattern (Pixabay Content License allows use in commercial games, no credit required). **Confirm with Malte it is from Pixabay and note the artist.** -3 dB.
+- Not used: "Brummor och tas" (Bill made it for fun), "Ace of Base - The Sign" (copyrighted).
 
 ## Code and engine
-- Code: Loke, Malte, Fredrik. 3D models: Loke. 2D sprite making, icons, music: Malte.
+- Code: Loke, Malte, Fredrik. 3D models: Loke. 2D sprite making, icons, music choice: Malte.
 - Godot Engine (MIT). GodotSteam (MIT) once installed.

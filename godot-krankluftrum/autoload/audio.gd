@@ -39,7 +39,7 @@ func play(sfx: String, volume_db := 0.0, pitch_jitter := 0.08) -> void:
 			p.play()
 			return
 
-## A track without its own file plays theme.ogg (Malte's "Brummor och tas"), which keeps going across scenes.
+## A track without its own file plays theme.ogg (the big band swing from the Unity version), which keeps going across scenes.
 func music(track: String) -> void:
 	var path := "res://audio/music/%s.ogg" % track
 	if not ResourceLoader.exists(path):
