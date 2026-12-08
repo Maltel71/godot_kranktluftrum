@@ -176,28 +176,73 @@ def strip(src, axis, lim, mat, rot=0.0, scale=1.0):
     return link(bpy.data.objects.new("strip", me))
 
 
-# First bomber design (camo, red wingtips, four engines); Loke picked it over the MiG kitbash 2026-12-08.
+# Bomber v3 (2026-12-08, from Loke's description): dark green, four engines hanging under the wing, rounded glass nose.
+def loft(name, prof, m, n=32, x=0.0, z=0.0, flat=1.0):
+    """Smooth body of revolution along +y. prof = [(y, r), ...] from tail to nose; flat squashes z."""
+    bm = bmesh.new(); rings = []
+    for y, r in prof:
+        rings.append([bm.verts.new((x + r * math.cos(2 * math.pi * k / n), y, z + flat * r * math.sin(2 * math.pi * k / n))) for k in range(n)])
+    for a, b in zip(rings, rings[1:]):
+        for k in range(n):
+            bm.faces.new((a[k], a[(k + 1) % n], b[(k + 1) % n], b[k]))
+    for ring in (rings[0], rings[-1]):
+        c = bm.verts.new((x, ring[0].co.y, z))
+        for k in range(n):
+            bm.faces.new((ring[k], ring[(k + 1) % n], c))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    me = bpy.data.meshes.new(name); bm.to_mesh(me); bm.free(); me.materials.append(m)
+    o = link(bpy.data.objects.new(name, me)); smooth(o); return o
+
+
+def bevel(o, w=.25):
+    md = o.modifiers.new("bv", 'BEVEL'); md.width = w; md.segments = 3; smooth(o); return o
+
+
 @job
 def boss_bomber():
     fresh()
-    ol = camo("bomcamo", (0x2c3029, 0x4a5230, 0x5d615d), scale=.05)
-    dk = M("bdk", 0x2a2d2e, .45, .5); red = M("bred", RED, .5); glass = M("bgl", 0x23333f, .2, .3)
-    o = [ell("fus", (0, 0, 0), (4.8, 43, 4.8), ol)]
-    LE = lambda x: 10 - 12 * (abs(x) - 4) / 46
-    TE = lambda x: -6 - 2 * (abs(x) - 4) / 46
-    o.append(prism("wing", [(-50, LE(50)), (-4, 10), (4, 10), (50, LE(50)), (50, TE(50)), (4, -6), (-4, -6), (-50, TE(50))], -.4, 1.2, ol))
+    green = camo("bomgreen", (0x18210f, 0x243118, 0x34442a), scale=.035, rough=.55)
+    dk = M("bdk", 0x1b1d1f, .4, .6); glass = M("bglass", 0x3c5a6e, .08, .2); frame = M("bframe", 0x10140c, .5)
+    prop = M("bprop", 0x111111, .5, .3); tip = M("btip", 0xd8b020, .5); red = M("bred", RED, .5)
+    o = []
+    # fuselage: long smooth body, blunt round nose
+    prof = [(-46, .6), (-42, 1.6), (-34, 3.0), (-22, 4.6), (-8, 5.6), (10, 5.9), (24, 5.8), (31, 5.4)]
+    o.append(loft("fus", prof, green, flat=.95))
+    # glass nose: half-sphere dome with frame rings
+    dome = [(31, 5.4), (33, 5.2), (35, 4.6), (37, 3.6), (38.5, 2.4), (39.4, 1.1), (39.7, .01)]
+    o.append(loft("nose", dome, glass, flat=.95))
+    for y, r in ((33.2, 5.25), (36.2, 4.2), (38.2, 2.7)):
+        o.append(cyl("rib", (0, y, 0), r + .08, .35, frame, axis='Y', verts=40))
+    o.append(box("spine", (0, 35.5, 5.0), (.35, 8.5, .4), frame))
+    o.append(ell("cockpit", (0, 24, 4.6), (2.6, 5.2, 2.0), glass))
+    o.append(ell("turret_top", (0, 8, 5.4), (2.2, 2.2, 1.4), glass))
+    # wing: tapered, rounded tips, mid-mounted
+    LE = lambda x: 15 - 9 * (abs(x) - 5) / 50
+    TE = lambda x: -4 + 5 * (abs(x) - 5) / 50
+    half = [(5, LE(5)), (30, LE(30)), (50, LE(50)), (54, LE(54) - 1.2), (55.5, (LE(55) + TE(55)) / 2), (54, TE(54) + 1), (50, TE(50)), (30, TE(30)), (5, TE(5))]
+    pts = half + [(-x, y) for x, y in reversed(half)]
+    o.append(bevel(prism("wing", pts, -.5, 1.1, green), .35))
+    # four engines hanging under the wing, cowling + prop in front of the leading edge
     for sx in (-1, 1):
-        o.append(prism("tipred", [(sx * 43, LE(43)), (sx * 50, LE(50)), (sx * 50, TE(50)), (sx * 43, TE(43))], 1.2, 1.3, red))
-        for x in (14, 32):
-            y = LE(x) + 3
-            o += [cyl("nac", (sx * x, y, 0.2), 3.3, 15, dk, axis='Y'), cyl("int", (sx * x, y + 8.2, .2), 3.4, 1.8, red, axis='Y'),
-                  cyl("exh", (sx * x, y - 8, .2), 2.6, 1.0, M("ex", 0x111111, .9), axis='Y')]
-        o.append(box("fin", (sx * 12, -39.5, 8), (1.2, 9, 8), ol))
-        o.append(box("fintip", (sx * 12, -39.5, 12.3), (1.3, 9, .8), red))
-    o.append(prism("stab", [(-18, -38), (-4, -33), (4, -33), (18, -38), (18, -42), (4, -40), (-4, -40), (-18, -42)], 0, 1.0, ol))
-    o.append(ell("canopy", (0, 31, 3.2), (2.7, 5.5, 2.2), glass))
-    o.append(prism("fusband", [(-4.2, 14), (4.2, 14), (4.2, 17), (-4.2, 17)], 4.0, 4.1, red))
-    render("boss_bomber", o, nose=(0, 1), pins={"gun_top": (0, 12, 5), "gun_tail": (0, -44, 2)})
+        for x in (17, 35):
+            X = sx * x; front = LE(x) + 7; Z = -2.4
+            o.append(loft("nac", [(TE(x) - 5, .4), (TE(x) - 2, 2.0), (LE(x) - 4, 3.0), (front - 2, 3.2), (front, 3.0)], green, x=X, z=Z))
+            o.append(cyl("cowl", (X, front - .3, Z), 3.25, 1.4, dk, axis='Y', verts=40))
+            o.append(loft("spin", [(front, 1.2), (front + 1.2, 1.0), (front + 2.2, .5), (front + 2.6, .01)], dk, x=X, z=Z))
+            for k in range(3):
+                a = math.radians(30 + k * 120)
+                c = Vector((X, front + .9, Z)); d = Vector((math.cos(a), 0, math.sin(a)))
+                o.append(box("blade", c + d * 3.6, (7.0, .35, .9), prop, rot=(0, -a, 0)))
+                o.append(box("bladetip", c + d * 6.6, (1.0, .4, 1.0), tip, rot=(0, -a, 0)))
+    # tail: stabiliser + fin, red star badges on the wings
+    st = [(4, -36), (18, -40), (19, -42.5), (17, -44), (4, -44)]
+    o.append(bevel(prism("stab", st + [(-x, y) for x, y in reversed(st)], 0, 1.0, green), .25))
+    o.append(bevel(box("fin", (0, -40, 5.5), (1.2, 9, 10), green), .3))
+    for sx in (-1, 1):
+        cx, cy = sx * 43, (LE(43) + TE(43)) / 2
+        star = [(cx + (3.2 if k % 2 == 0 else 1.3) * math.sin(k * math.pi / 5), cy + (3.2 if k % 2 == 0 else 1.3) * math.cos(k * math.pi / 5)) for k in range(10)]
+        o.append(prism("star", star, 1.1, 1.2, red))
+    render("boss_bomber", o, nose=(0, 1), pins={"gun_top": (0, 8, 5), "gun_tail": (0, -44, 2)})
 
 
 @job

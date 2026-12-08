@@ -76,7 +76,7 @@ func hit(dmg: float, by_bomb := false) -> void:
 		dmg *= 0.5
 	hp -= dmg
 	_flash = 0.06
-	modulate = Color(2.2, 2.2, 2.2)
+	modulate = Color(1.35, 1.35, 1.35)  # soft: under steady fire a boss would otherwise look washed out
 	if hp <= 0.0:
 		die(by_bomb)
 
