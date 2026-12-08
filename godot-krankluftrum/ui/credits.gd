@@ -15,7 +15,7 @@ func _ready() -> void:
 	var lines := [["KränktLuftRum", &"Title"], [AUTHOR, &"Heading"],
 		["CREDITS_CODE", &"Dim"], ["Loke, Malte, Fredrik", &""],
 		["CREDITS_3D", &"Dim"], ["Loke", &""],
-		["CREDITS_2D", &"Dim"], ["Loke", &""],
+		["CREDITS_2D", &"Dim"], ["Malte", &""],
 		["CREDITS_ICONS", &"Dim"], ["Malte", &""],
 		["CREDITS_MUSIC", &"Dim"], ["Malte", &""],
 		["CREDITS_EARSHOT", &""], ["CREDITS_GODOT", &""], ["CREDITS_THANKS", &"Heading"]]

@@ -26,5 +26,5 @@ The original earshot versions of the replaced sounds are kept in `tools/sfx_ears
 - theme.ogg: Malte, "Brummor och tas" (Airplane_Malte `Assets/Audio/BrummorOchTas.mp3`, -6 dB). Plays for every track that has no own file. **Confirm Malte made it himself.**
 
 ## Code and engine
-- Code: Loke, Malte, Fredrik.
+- Code: Loke, Malte, Fredrik. 3D models: Loke. 2D sprite making, icons, music: Malte.
 - Godot Engine (MIT). GodotSteam (MIT) once installed.
