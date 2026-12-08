@@ -59,16 +59,16 @@
  "boss_bomber": {
   "size": [
    768,
-   597
+   614
   ],
   "pins_px_from_center": {
    "gun_top": [
     0.0,
-    -76.3
+    -168.2
    ],
    "gun_tail": [
     0.0,
-    280.0
+    266.5
    ]
   },
   "centered_pivot": false
@@ -295,8 +295,8 @@
  },
  "bomber_gun": {
   "size": [
-   90,
-   90
+   97,
+   97
   ],
   "pins_px_from_center": {},
   "centered_pivot": true

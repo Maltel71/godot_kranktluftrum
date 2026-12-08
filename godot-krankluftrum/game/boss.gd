@@ -46,7 +46,7 @@ func _ready() -> void:
 		"bomber":
 			core = _part("boss_bomber", Vector2.ZERO, 2500.0, 250.0, false, true)
 			var sz := _size(core)
-			for off: Vector2 in [Vector2(-0.3, 0.02), Vector2(0.3, 0.02), Vector2(0, 0.14), Vector2(0, -0.45)]:
+			for off: Vector2 in [Vector2(-0.381, -0.092), Vector2(0.381, -0.092), Vector2(0, 0.274), Vector2(0, -0.434)]:  # wing gunners, top, tail (tools/sprite_meta.json)
 				turrets.append(_part("bomber_gun", off * sz, 150.0, 34.0, false))
 	for p in parts:
 		max_hp += p.max_hp
