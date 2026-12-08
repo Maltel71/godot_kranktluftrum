@@ -144,6 +144,9 @@ func _run() -> void:
 	var space := InputMap.action_get_events("shoot").any(func(e: InputEvent) -> bool:
 		return e is InputEventKey and e.physical_keycode == KEY_SPACE)
 	ok(space, "Space shoots")
+	ok(InputMap.action_get_events("shoot").any(func(e: InputEvent) -> bool:
+		return e is InputEventMouseButton and e.button_index == MOUSE_BUTTON_LEFT), "left click shoots")
+	ok(G.get_node("/root/Audio").get("_music").playing, "music plays")
 
 	# blimp: kill every turret first, then the core -> Turret Surgeon
 	G.start_level(3)

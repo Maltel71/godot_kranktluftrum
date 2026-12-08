@@ -23,6 +23,11 @@ QUIT_MENU,Quit to menu,Till huvudmenyn
 ACH_UNLOCKED,Achievement unlocked,Prestation upplåst
 ACH_COUNT,Unlocked:,Upplåsta:
 CREDITS_GODOT,Made with Godot Engine,Gjort med Godot Engine
+CREDITS_CODE,Code,Kod
+CREDITS_3D,3D models and everything else,3D-modeller och allt annat
+CREDITS_2D,2D sprite editing,Redigering av 2D-sprites
+CREDITS_ICONS,Icons,Ikoner
+CREDITS_MUSIC,Music,Musik
 CREDITS_EARSHOT,"Sounds: pgi and SamsterBirdies (Freesound, CC0), Malte, earshot","Ljud: pgi och SamsterBirdies (Freesound, CC0), Malte, earshot"
 CREDITS_THANKS,Thanks for flying!,Tack för att du flög!
 LEVEL_1_NAME,Village,Byn

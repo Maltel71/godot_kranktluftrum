@@ -74,3 +74,6 @@ func _add_inputs() -> void:
 				ev = InputEventKey.new()
 				ev.physical_keycode = e
 			InputMap.action_add_event(action, ev)
+	var click := InputEventMouseButton.new()  # left mouse button also shoots
+	click.button_index = MOUSE_BUTTON_LEFT
+	InputMap.action_add_event("shoot", click)

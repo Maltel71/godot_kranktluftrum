@@ -1,6 +1,6 @@
 extends Control
 
-const AUTHOR := "A game by Loke"
+const AUTHOR := "A game by Loke, Malte and Fredrik"
 const SPEED := 110.0       ## pixels per second
 const SKIP_AFTER := 3.0    ## seconds before a key press skips the credits
 
@@ -12,7 +12,13 @@ func _ready() -> void:
 	UI.background(self)
 	_col.custom_minimum_size.x = 900
 	_col.add_theme_constant_override("separation", 40)
-	var lines := [["KränktLuftRum", &"Title"], [AUTHOR, &"Heading"], ["CREDITS_GODOT", &""], ["CREDITS_EARSHOT", &""], ["CREDITS_THANKS", &"Heading"]]
+	var lines := [["KränktLuftRum", &"Title"], [AUTHOR, &"Heading"],
+		["CREDITS_CODE", &"Dim"], ["Loke, Malte, Fredrik", &""],
+		["CREDITS_3D", &"Dim"], ["Loke", &""],
+		["CREDITS_2D", &"Dim"], ["Loke", &""],
+		["CREDITS_ICONS", &"Dim"], ["Malte", &""],
+		["CREDITS_MUSIC", &"Dim"], ["Malte", &""],
+		["CREDITS_EARSHOT", &""], ["CREDITS_GODOT", &""], ["CREDITS_THANKS", &"Heading"]]
 	for l: Array in lines:
 		var lab := UI.label(_col, l[0], l[1])
 		lab.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER

@@ -39,13 +39,19 @@ func play(sfx: String, volume_db := 0.0, pitch_jitter := 0.08) -> void:
 			p.play()
 			return
 
+## A track without its own file plays theme.ogg (Malte's "Brummor och tas"), which keeps going across scenes.
 func music(track: String) -> void:
-	if track == _music_name:
+	var path := "res://audio/music/%s.ogg" % track
+	if not ResourceLoader.exists(path):
+		path = "res://audio/music/theme.ogg"
+	if path == _music_name:
 		return
-	_music_name = track
-	var s := _load("res://audio/music/%s.ogg" % track)
+	_music_name = path
+	var s := _load(path)
 	_music.stop()
 	if s:
+		if s is AudioStreamOggVorbis:
+			s.loop = track != "ending"
 		_music.stream = s
 		_music.play()
 
