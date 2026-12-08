@@ -176,30 +176,28 @@ def strip(src, axis, lim, mat, rot=0.0, scale=1.0):
     return link(bpy.data.objects.new("strip", me))
 
 
+# First bomber design (camo, red wingtips, four engines); Loke picked it over the MiG kitbash 2026-12-08.
 @job
 def boss_bomber():
-    fresh(True)
-    mig = bpy.data.objects["Cube"]; mm = texmat("migb", MIG_TEX, gain=2.4, sat=1.2)
-    fus = strip(mig, 0, 6.5, mm, rot=math.pi, scale=1.35)
-    wt = texmat("wing", SRC + "Wings_Both_DefaultMaterial_BaseMap.png", gain=2.4, sat=1.1)
-    objs = [fus]
-    def wings(scale, y, z):
-        w = import_fbx("Wings_Both.fbx")
-        for o in w: setmat(o, wt)
-        root = bpy.data.objects.new("wr", None); link(root); root.scale = scale; root.location = (0, y, z)
-        for o in w: o.parent = root
-        return w
-    WY = 6
-    objs += wings((4.2, 4.2, 1.6), WY, 1); objs += wings((1.8, 1.8, 1.0), -44, 2)
-    dk = M("nac", 0x3a3d3f, .5, .4)
+    fresh()
+    ol = camo("bomcamo", (0x2c3029, 0x4a5230, 0x5d615d), scale=.05)
+    dk = M("bdk", 0x2a2d2e, .45, .5); red = M("bred", RED, .5); glass = M("bgl", 0x23333f, .2, .3)
+    o = [ell("fus", (0, 0, 0), (4.8, 43, 4.8), ol)]
+    LE = lambda x: 10 - 12 * (abs(x) - 4) / 46
+    TE = lambda x: -6 - 2 * (abs(x) - 4) / 46
+    o.append(prism("wing", [(-50, LE(50)), (-4, 10), (4, 10), (50, LE(50)), (50, TE(50)), (4, -6), (-4, -6), (-50, TE(50))], -.4, 1.2, ol))
     for sx in (-1, 1):
-        for x in (15, 33):
-            p = import_fbx("blimp_propeller.fbx"); pm = texmat("pr", SRC + "blimp_propeller_DefaultMaterial_BaseMap.png", gain=2.0)
-            root = bpy.data.objects.new("pr", None); link(root); root.scale = (.3,) * 3; root.location = (sx * x, WY + 18 - abs(x) * .25, 1.5)
-            for o in p: setmat(o, pm); o.rotation_euler = (0, math.pi / 2, 0); o.parent = root
-            objs += p; objs.append(cyl("nac", (sx * x, WY + 8 - abs(x) * .25, 0.5), 2.6, 18, dk, axis='Y'))
-    bpy.context.view_layer.update()
-    render("boss_bomber", objs, nose=(0, 1), pins={"gun_top": (0, 10, 4), "gun_tail": (0, -48, 3)})
+        o.append(prism("tipred", [(sx * 43, LE(43)), (sx * 50, LE(50)), (sx * 50, TE(50)), (sx * 43, TE(43))], 1.2, 1.3, red))
+        for x in (14, 32):
+            y = LE(x) + 3
+            o += [cyl("nac", (sx * x, y, 0.2), 3.3, 15, dk, axis='Y'), cyl("int", (sx * x, y + 8.2, .2), 3.4, 1.8, red, axis='Y'),
+                  cyl("exh", (sx * x, y - 8, .2), 2.6, 1.0, M("ex", 0x111111, .9), axis='Y')]
+        o.append(box("fin", (sx * 12, -39.5, 8), (1.2, 9, 8), ol))
+        o.append(box("fintip", (sx * 12, -39.5, 12.3), (1.3, 9, .8), red))
+    o.append(prism("stab", [(-18, -38), (-4, -33), (4, -33), (18, -38), (18, -42), (4, -40), (-4, -40), (-18, -42)], 0, 1.0, ol))
+    o.append(ell("canopy", (0, 31, 3.2), (2.7, 5.5, 2.2), glass))
+    o.append(prism("fusband", [(-4.2, 14), (4.2, 14), (4.2, 17), (-4.2, 17)], 4.0, 4.1, red))
+    render("boss_bomber", o, nose=(0, 1), pins={"gun_top": (0, 12, 5), "gun_tail": (0, -44, 2)})
 
 
 @job
