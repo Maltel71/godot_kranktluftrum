@@ -1,0 +1,379 @@
+{
+ "theme": null,
+ "format": "wav",
+ "formats": [
+  "wav"
+ ],
+ "sounds": [
+  {
+   "name": "player_shoot",
+   "file": "player_shoot.wav",
+   "files": [
+    "player_shoot.wav"
+   ],
+   "sound": "gunshot/rifle",
+   "dur_s": 0.832,
+   "lufs_max": -18.6,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 1,
+    "recording": "recording 1 of 1"
+   }
+  },
+  {
+   "name": "enemy_shoot",
+   "file": "enemy_shoot.wav",
+   "files": [
+    "enemy_shoot.wav"
+   ],
+   "sound": "pop/soft",
+   "dur_s": 0.28,
+   "lufs_max": -21.7,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "hit",
+   "file": "hit.wav",
+   "files": [
+    "hit.wav"
+   ],
+   "sound": "rim/shot",
+   "dur_s": 0.499,
+   "lufs_max": -20.6,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 3,
+    "of": 4,
+    "recording": "recording 3 of 4"
+   }
+  },
+  {
+   "name": "player_hurt",
+   "file": "player_hurt.wav",
+   "files": [
+    "player_hurt.wav"
+   ],
+   "sound": "hit/metal",
+   "dur_s": 1.03,
+   "lufs_max": -19.1,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "explosion_small",
+   "file": "explosion_small.wav",
+   "files": [
+    "explosion_small.wav"
+   ],
+   "sound": "explosion/small",
+   "dur_s": 0.598,
+   "lufs_max": -20.9,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "explosion_big",
+   "file": "explosion_big.wav",
+   "files": [
+    "explosion_big.wav"
+   ],
+   "sound": "explosion/big",
+   "dur_s": 2.881,
+   "lufs_max": -19.3,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "boss_explosion",
+   "file": "boss_explosion.wav",
+   "files": [
+    "boss_explosion.wav"
+   ],
+   "sound": "explosion/far",
+   "dur_s": 6.056,
+   "lufs_max": -18.4,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 3,
+    "of": 4,
+    "recording": "recording 3 of 4"
+   }
+  },
+  {
+   "name": "missile_launch",
+   "file": "missile_launch.wav",
+   "files": [
+    "missile_launch.wav"
+   ],
+   "sound": "rocket/launch",
+   "dur_s": 4.914,
+   "lufs_max": -18.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "flare",
+   "file": "flare.wav",
+   "files": [
+    "flare.wav"
+   ],
+   "sound": "bottle/open",
+   "dur_s": 0.941,
+   "lufs_max": -16.5,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "bomb_drop",
+   "file": "bomb_drop.wav",
+   "files": [
+    "bomb_drop.wav"
+   ],
+   "sound": "explosion/big",
+   "dur_s": 2.338,
+   "lufs_max": -18.3,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "bomb_explode",
+   "file": "bomb_explode.wav",
+   "files": [
+    "bomb_explode.wav"
+   ],
+   "sound": "explosion/big",
+   "dur_s": 2.732,
+   "lufs_max": -20.2,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "pickup_power",
+   "file": "pickup_power.wav",
+   "files": [
+    "pickup_power.wav"
+   ],
+   "sound": "power_up/rise",
+   "dur_s": 0.432,
+   "lufs_max": -16.4,
+   "loop": false,
+   "ok": true,
+   "pitch": "C5"
+  },
+  {
+   "name": "pickup_repair",
+   "file": "pickup_repair.wav",
+   "files": [
+    "pickup_repair.wav"
+   ],
+   "sound": "ratchet/wrench",
+   "dur_s": 1.745,
+   "lufs_max": -21.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 2,
+    "recording": "recording 2 of 2"
+   }
+  },
+  {
+   "name": "pickup_bomb",
+   "file": "pickup_bomb.wav",
+   "files": [
+    "pickup_bomb.wav"
+   ],
+   "sound": "pickup/blip",
+   "dur_s": 0.298,
+   "lufs_max": -18.5,
+   "loop": false,
+   "ok": true,
+   "pitch": "C6"
+  },
+  {
+   "name": "checkpoint",
+   "file": "checkpoint.wav",
+   "files": [
+    "checkpoint.wav"
+   ],
+   "sound": "chirp/robin",
+   "dur_s": 1.399,
+   "lufs_max": -14.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 3,
+    "recording": "recording 1 of 3"
+   }
+  },
+  {
+   "name": "warning",
+   "file": "warning.wav",
+   "files": [
+    "warning.wav"
+   ],
+   "sound": "siren/pass",
+   "dur_s": 3.654,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "level_clear",
+   "file": "level_clear.wav",
+   "files": [
+    "level_clear.wav"
+   ],
+   "sound": "sting/reveal",
+   "dur_s": 1.331,
+   "lufs_max": -18.4,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "player_death",
+   "file": "player_death.wav",
+   "files": [
+    "player_death.wav"
+   ],
+   "sound": "explosion/big",
+   "dur_s": 2.7,
+   "lufs_max": -20.5,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "ui_move",
+   "file": "ui_move.wav",
+   "files": [
+    "ui_move.wav"
+   ],
+   "sound": "click/soft",
+   "dur_s": 0.04,
+   "lufs_max": -20.1,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "ui_select",
+   "file": "ui_select.wav",
+   "files": [
+    "ui_select.wav"
+   ],
+   "sound": "success/shutter",
+   "dur_s": 0.36,
+   "lufs_max": -15.2,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "ui_back",
+   "file": "ui_back.wav",
+   "files": [
+    "ui_back.wav"
+   ],
+   "sound": "switch/small",
+   "dur_s": 0.282,
+   "lufs_max": -18.6,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 2,
+    "recording": "recording 2 of 2"
+   }
+  },
+  {
+   "name": "achievement",
+   "file": "achievement.wav",
+   "files": [
+    "achievement.wav"
+   ],
+   "sound": "bell/shop",
+   "dur_s": 1.885,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "nuke_flash",
+   "file": "nuke_flash.wav",
+   "files": [
+    "nuke_flash.wav"
+   ],
+   "sound": "fall/sub",
+   "dur_s": 3.847,
+   "lufs_max": -23.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 4,
+    "of": 4,
+    "recording": "recording 4 of 4"
+   }
+  },
+  {
+   "name": "heli_loop",
+   "file": "heli_loop.wav",
+   "files": [
+    "heli_loop.wav"
+   ],
+   "sound": "helicopter/rotor",
+   "dur_s": 2.739,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 1,
+    "recording": "recording 1 of 1"
+   }
+  },
+  {
+   "name": "engine_loop",
+   "file": "engine_loop.wav",
+   "files": [
+    "engine_loop.wav"
+   ],
+   "sound": "drone/dark",
+   "dur_s": 7.72,
+   "lufs_max": -26.0,
+   "loop": false,
+   "ok": true,
+   "pitch": "D2"
+  },
+  {
+   "name": "wind_loop",
+   "file": "wind_loop.wav",
+   "files": [
+    "wind_loop.wav"
+   ],
+   "sound": "night/crickets",
+   "dur_s": 4.0,
+   "lufs_max": -30.0,
+   "loop": true,
+   "ok": true
+  }
+ ]
+}

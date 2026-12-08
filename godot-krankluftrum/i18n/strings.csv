@@ -1,0 +1,87 @@
+keys,en,sv
+PLAY,Play,Spela
+CONTINUE,Continue,Fortsätt
+OPTIONS,Options,Inställningar
+ACHIEVEMENTS,Achievements,Prestationer
+CREDITS,Credits,Eftertexter
+QUIT,Quit,Avsluta
+BACK,Back,Tillbaka
+LEVEL_SELECT,Select level,Välj bana
+LOCKED,Locked,Låst
+OPT_LANG,Language,Språk
+OPT_MASTER,Master volume,Huvudvolym
+OPT_MUSIC,Music,Musik
+OPT_SFX,Effects,Ljudeffekter
+OPT_FULLSCREEN,Fullscreen,Helskärm
+OPT_SHAKE,Screen shake,Skakande skärm
+ON,On,På
+OFF,Off,Av
+PAUSED,Paused,Pausad
+RESUME,Resume,Fortsätt spela
+RESTART,Restart from checkpoint,Börja om från checkpoint
+QUIT_MENU,Quit to menu,Till huvudmenyn
+ACH_UNLOCKED,Achievement unlocked,Prestation upplåst
+ACH_COUNT,Unlocked:,Upplåsta:
+CREDITS_GODOT,Made with Godot Engine,Gjort med Godot Engine
+CREDITS_EARSHOT,"Sounds: pgi and SamsterBirdies (Freesound, CC0), Malte, earshot","Ljud: pgi och SamsterBirdies (Freesound, CC0), Malte, earshot"
+CREDITS_THANKS,Thanks for flying!,Tack för att du flög!
+LEVEL_1_NAME,Village,Byn
+LEVEL_2_NAME,Coast,Kusten
+LEVEL_3_NAME,Air Base,Flygbasen
+LEVEL_4_NAME,Nuclear Plant,Kärnkraftverket
+LEVEL_5_NAME,The Capital,Huvudstaden
+LEVEL_1_INTRO,The Grey Coalition has parked a tank column in somebody's potato field. Go and have a word.,Grå koalitionen har ställt en stridsvagnskolonn i någons potatisland. Gå och prata med dem.
+LEVEL_2_INTRO,They brought helicopters to the beach. The seagulls have filed a complaint.,De har tagit med helikoptrar till stranden. Måsarna har lämnat in ett klagomål.
+LEVEL_3_INTRO,Their air base is hidden inside a mountain. Hidden badly. We can see the sign from here.,Deras flygbas är gömd inne i ett berg. Dåligt gömd. Vi ser skylten härifrån.
+LEVEL_4_INTRO,"A nuclear plant, a lot of guns and one very large bomber. What could go wrong?","Ett kärnkraftverk, massor av kanoner och ett väldigt stort bombplan. Vad kan gå fel?"
+LEVEL_5_INTRO,"Night over the enemy capital. You fly the nuke plane. End this for good, then go home for fika.",Natt över fiendens huvudstad. Du flyger kärnvapenplanet. Avsluta det här för gott och åk sedan hem på fika.
+HUD_SCORE,Score,Poäng
+HUD_BEST,Best,Rekord
+HUD_HP,Hull,Skrov
+HUD_POWER,Power,Styrka
+HUD_FLARES,Flares,Motmedel
+HUD_BOMBS,Bombs,Bomber
+HUD_LEVEL,Level,Bana
+CHECKPOINT,Checkpoint,Checkpoint
+BOSS_WARNING,Warning: big thing incoming,Varning: något stort närmar sig
+LEVEL_CLEAR,Level clear!,Banan avklarad!
+RETRY,Shot down! Back to the checkpoint...,Nedskjuten! Tillbaka till checkpointen...
+DROP_PROMPT,Press BOMB to drop it,Tryck på BOMB för att fälla den
+ENDING_TEXT,The war is over.\nThe airspace is no longer violated.\nFika for everyone.,Kriget är slut.\nLuftrummet kränks inte längre.\nFika åt alla.
+BOSS_1,KV-2 Column,KV-2-kolonnen
+BOSS_2,Big Chopper,Stora helikoptern
+BOSS_3,The Armored Blimp,Det pansrade luftskeppet
+BOSS_4,Grey Heavy Bomber,Grå tunga bombplanet
+CONTROLS_HINT,Move: WASD / stick   Shoot: Space / A   Flare: F / X   Bomb: Q / B   Pause: Esc / Start,Flyg: WASD / spak   Skjut: Mellanslag / A   Motmedel: F / X   Bomb: Q / B   Paus: Esc / Start
+ACH_LEVEL_1_NAME,"Tanks, But No Tanks","Tanks, nej tack"
+ACH_LEVEL_1_DESC,Beat the KV-2 tank column,Besegra stridsvagnskolonnen KV-2
+ACH_LEVEL_2_NAME,Chopped,Hackad
+ACH_LEVEL_2_DESC,Beat the giant helicopter,Besegra den gigantiska attackhelikoptern
+ACH_LEVEL_3_NAME,Pop Goes the Blimp,Pang sa luftskeppet
+ACH_LEVEL_3_DESC,Beat the armored blimp,Besegra det pansrade luftskeppet
+ACH_LEVEL_4_NAME,Bomber Down,Bombplan i backen
+ACH_LEVEL_4_DESC,Beat the huge bomber,Besegra det enorma bombplanet
+ACH_FINISH_NAME,Airspace Restored,Luftrummet återställt
+ACH_FINISH_DESC,Finish the game,Spela klart spelet
+ACH_FLAWLESS_NAME,Untouchable,Orörbar
+ACH_FLAWLESS_DESC,Finish any level without taking damage,Klara en bana utan att ta skada
+ACH_NO_REPAIR_NAME,Duct Tape Only,Bara silvertejp
+ACH_NO_REPAIR_DESC,Finish a level without picking up a repair,Klara en bana utan att plocka upp en reparation
+ACH_CLOSE_CALL_NAME,Running on Fumes,På ångorna
+ACH_CLOSE_CALL_DESC,Beat a boss with under 10% HP,Besegra en boss med under 10 % skrov kvar
+ACH_MAX_POWER_NAME,Fully Armed,Fullt beväpnad
+ACH_MAX_POWER_DESC,Reach weapon power 4,Nå vapenstyrka 4
+ACH_FLARES_NAME,Fireworks Show,Fyrverkeriuppvisning
+ACH_FLARES_DESC,25 missiles fooled by your flares,Lura 25 missiler med dina motmedel
+ACH_BOMBS_NAME,Bombs Away,Bomber ur
+ACH_BOMBS_DESC,Destroy 50 ground targets with bombs,Förstör 50 markmål med bomber
+ACH_HELIS_NAME,Rotor Collector,Rotorsamlaren
+ACH_HELIS_DESC,Shoot down 100 helicopters,Skjut ner 100 helikoptrar
+ACH_ACE_NAME,Ace of the North,Nordens ess
+ACH_ACE_DESC,Shoot down 1000 enemies in total,Skjut ner 1000 fiender totalt
+ACH_TURRETS_NAME,Turret Surgeon,Tornkirurgen
+ACH_TURRETS_DESC,Destroy every blimp turret before its core,Förstör alla luftskeppets kanontorn före kärnan
+ACH_SCORE_NAME,Show-Off,Skrytmåns
+ACH_SCORE_DESC,60 000 points in one level,60 000 poäng på en enda bana
+ACH_FIKA_NAME,Fika Break,Fika-paus
+ACH_FIKA_DESC,Pause during a boss fight,Pausa under en bosstrid

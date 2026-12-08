@@ -1,0 +1,376 @@
+{
+ "barrel": {
+  "size": [
+   38,
+   37
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "berg_hangar": {
+  "size": [
+   388,
+   350
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "blimp": {
+  "size": [
+   356,
+   648
+  ],
+  "pins_px_from_center": {
+   "gun_a": [
+    -0.1,
+    -160.4
+   ],
+   "gun_b": [
+    -0.1,
+    131.2
+   ]
+  },
+  "centered_pivot": false
+ },
+ "blimp_propeller": {
+  "size": [
+   118,
+   118
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "boat": {
+  "size": [
+   56,
+   168
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "bomb": {
+  "size": [
+   22,
+   44
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "boss_bomber": {
+  "size": [
+   751,
+   768
+  ],
+  "pins_px_from_center": {
+   "gun_top": [
+    -0.1,
+    -71.9
+   ],
+   "gun_tail": [
+    -0.1,
+    345.1
+   ]
+  },
+  "centered_pivot": false
+ },
+ "boss_heli": {
+  "size": [
+   202,
+   428
+  ],
+  "pins_px_from_center": {
+   "rotor": [
+    -0.2,
+    -92.7
+   ]
+  },
+  "centered_pivot": false
+ },
+ "box": {
+  "size": [
+   48,
+   48
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "church": {
+  "size": [
+   94,
+   228
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "enemy_fighter": {
+  "size": [
+   148,
+   138
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "enemy_heli": {
+  "size": [
+   64,
+   158
+  ],
+  "pins_px_from_center": {
+   "rotor": [
+    -0.1,
+    -33.1
+   ]
+  },
+  "centered_pivot": false
+ },
+ "garage_tent": {
+  "size": [
+   112,
+   158
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "hangar": {
+  "size": [
+   368,
+   226
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "house1": {
+  "size": [
+   116,
+   158
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "house2": {
+  "size": [
+   158,
+   140
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "missile": {
+  "size": [
+   27,
+   78
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "missile_truck": {
+  "size": [
+   46,
+   118
+  ],
+  "pins_px_from_center": {
+   "launcher": [
+    0.1,
+    25.2
+   ]
+  },
+  "centered_pivot": false
+ },
+ "nuclear_building": {
+  "size": [
+   419,
+   428
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "nuclear_tower": {
+  "size": [
+   301,
+   308
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "nuke": {
+  "size": [
+   49,
+   78
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "nuke_plane": {
+  "size": [
+   188,
+   181
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "phone_tower": {
+  "size": [
+   98,
+   92
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "player": {
+  "size": [
+   178,
+   171
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "silo": {
+  "size": [
+   118,
+   113
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "street_light": {
+  "size": [
+   15,
+   48
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "taller_house": {
+  "size": [
+   178,
+   85
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "tank": {
+  "size": [
+   102,
+   138
+  ],
+  "pins_px_from_center": {
+   "turret": [
+    -0.1,
+    -9.8
+   ]
+  },
+  "centered_pivot": false
+ },
+ "tree": {
+  "size": [
+   116,
+   118
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "tree2": {
+  "size": [
+   108,
+   100
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "tree3": {
+  "size": [
+   128,
+   126
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": false
+ },
+ "blimp_turret": {
+  "size": [
+   236,
+   236
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": true
+ },
+ "bomber_gun": {
+  "size": [
+   94,
+   94
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": true
+ },
+ "missile_truck_launcher": {
+  "size": [
+   99,
+   99
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": true
+ },
+ "tank_turret": {
+  "size": [
+   269,
+   269
+  ],
+  "pins_px_from_center": {},
+  "centered_pivot": true
+ },
+ "heli_rotor": {
+  "size": [
+   198,
+   198
+  ],
+  "centered_pivot": true
+ },
+ "boss_heli_rotor": {
+  "size": [
+   528,
+   528
+  ],
+  "centered_pivot": true
+ },
+ "house1_night": {
+  "size": [
+   116,
+   158
+  ]
+ },
+ "house2_night": {
+  "size": [
+   158,
+   140
+  ]
+ },
+ "taller_house_night": {
+  "size": [
+   178,
+   85
+  ]
+ },
+ "church_night": {
+  "size": [
+   94,
+   228
+  ]
+ },
+ "pickup_power": {
+  "size": [
+   64,
+   64
+  ]
+ },
+ "pickup_repair": {
+  "size": [
+   64,
+   64
+  ]
+ },
+ "pickup_bomb": {
+  "size": [
+   64,
+   64
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+p="render_sprites.py"; s=open(p,encoding="utf-8").read()
+s=s.replace("    new = [o for o in bpy.data.objects if o not in before and o.type == 'MESH']","    for o in [o for o in bpy.data.objects if o not in before and o.type in ('LIGHT', 'CAMERA')]:\n        bpy.data.objects.remove(o)\n    new = [o for o in bpy.data.objects if o not in before and o.type == 'MESH']")
+open(p,"w",encoding="utf-8").write(s)
+p="jobs2.py"; s=open(p,encoding="utf-8").read()
+s=s.replace('0x3f7a35, 0x5a4326, flat=False, thresh=-.2','0x4a8a3a, 0x2f6228, flat=False').replace('0x5c8f3d, 0x5a4326, flat=False, rot=70, thresh=-.2','0x6a9a42, 0x3c6a2a, flat=False, rot=70').replace('0xb5702a, 0x5a4326, flat=False, rot=140, thresh=-.2','0xc07a2c, 0x8a5420, flat=False, rot=140')
+open(p,"w",encoding="utf-8").write(s)

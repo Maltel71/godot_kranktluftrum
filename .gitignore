@@ -11,11 +11,11 @@
 # ==========================================
 # Godot-specific builds and metadata
 .godot/
-*.uid
+# *.uid files must be committed in Godot 4.4+
 
 # Godot export templates and binaries (if stored in repo)
 *.tmp
-export_presets.cfg
+# export_presets.cfg is committed: no secrets in it (no encryption key set)
 
 # ==========================================
 # 3. UNITY
@@ -60,3 +60,6 @@ crashlytics-build.properties
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+build/
+tools/raw/

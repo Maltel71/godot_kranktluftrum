@@ -44,7 +44,7 @@ From the interview on 2026-12-08. Code gets rewritten from scratch; the old comp
 | ACH_HELIS | Rotor Collector | Shoot down 100 helicopters |
 | ACH_ACE | Ace of the North | Shoot down 1000 enemies in total |
 | ACH_TURRETS | Turret Surgeon | Destroy every blimp turret before its core |
-| ACH_SCORE | Show-Off | 100 000 points in one level |
+| ACH_SCORE | Show-Off | 60 000 points in one level |
 | ACH_FIKA | Fika Break | Pause during a boss fight |
 
 ## Done means
