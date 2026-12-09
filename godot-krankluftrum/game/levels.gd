@@ -10,7 +10,7 @@ const DATA := [
 	{},
 	{ground = "ground_village", strip = "", decor = ["house1", "house2", "church", "silo", "tree", "tree2", "tree3",
 		"barrel", "box", "phone_tower", "garage_tent", "street_light"], decor_x = [40, 1040], ground_x = [120, 960],
-		pool = ["dive", "dive", "swoop", "vee", "heli", "truck"], density = 0.8, boss = "tank",
+		pool = ["dive", "dive", "swoop", "vee", "heli", "truck"], density = 1.05, boss = "tank",
 		powers = [10.0, 40.0, 90.0, 128.0], repairs = [70.0, 140.0]},
 	{ground = "ground_sea", strip = "ground_beach", strip_x = 0, decor = ["boat"], decor_x = [560, 1040],
 		ground_x = [90, 380], pool = ["dive", "swoop", "vee", "heli", "heli", "truck"], density = 0.95, boss = "heli",
