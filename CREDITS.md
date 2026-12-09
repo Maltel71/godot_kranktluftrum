@@ -4,7 +4,7 @@ Check this list before every Steam release. Nothing with a NonCommercial (NC) li
 
 ## Art
 - All 3D models and textures: Loke (`Desktop/saker/Kränktluftrum`, `Downloads/Kränkt.blend`), rendered to sprites by `tools/render_sprites.py`.
-- Original 2D sprites from the first Godot version (`old/textures`, put back by `tools/use_originals.py`): player Saab, enemy MiG, heli, missile truck. Game icon: Malte's `saabforicon.png`.
+- Original 2D sprites from the first Godot version (`old/textures`, put back by `tools/use_originals.py`): player Saab, enemy MiG, heli, missile truck. Game icon: a render of Loke's player plane model (Malte's `saabforicon.png` was tried and dropped).
 - Pickup icons: Loke's RedCross.png, TreKronor_Decal.png and the bomb model.
 - Heli rotor: Loke's `chopper-blades-spinning-400x400.png`. **Origin unknown: confirm it is self-made.**
 - Missile, boat, bomber engine nacelles, heli stub wings, ground tiles, night tints: made procedurally.

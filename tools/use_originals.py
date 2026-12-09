@@ -23,11 +23,4 @@ for src, dst, turn, size in JOBS:
     im.save(ART / dst)
     print(dst, im.size)
 
-# Malte's icon: centred on a square canvas
-ic = Image.open(OLD / "saabforicon.png").convert("RGBA")
-ic = ic.crop(ic.getbbox())
-side = max(ic.size)
-sq = Image.new("RGBA", (side, side))
-sq.paste(ic, ((side - ic.width) // 2, (side - ic.height) // 2))
-sq.resize((256, 256), Image.LANCZOS).save(ART.parent / "icon.png")
-print("icon.png 256x256")
+# The game icon stays the render of Loke's player plane (icon.png); Malte's saabforicon.png is not used.
