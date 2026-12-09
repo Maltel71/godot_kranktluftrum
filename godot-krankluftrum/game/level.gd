@@ -163,26 +163,27 @@ func _spawn_decor(y: float) -> void:
 
 func _event(kind: String, at: float) -> void:
 	var gx: Array = data.get("ground_x", [150, 930])
+	var extra: int = data.get("extra", 0)  ## more enemies per wave
 	match kind:
 		"dive":
 			var x := randf_range(200.0, 880.0)
-			for i in 3 + int(Game.level / 2.0):
+			for i in 3 + int(Game.level / 2.0) + extra:
 				_later(i * 0.35, spawn.bind("fighter_dive", Vector2(clampf(x + (i - 1) * 110.0, 80.0, 1000.0), -80.0), {phase = i}))
 		"vee":
-			for i in 5:
-				var off := float(i - 2)
+			for i in 5 + 2 * extra:
+				var off := float(i - 2 - extra)
 				_later(absf(off) * 0.25, spawn.bind("fighter_dive", Vector2(540.0 + off * 150.0, -80.0), {phase = 0.0}))
 		"swoop":
 			var side := -1.0 if randf() < 0.5 else 1.0
-			for i in 5:
+			for i in 5 + extra:
 				_later(i * 0.4, spawn.bind("fighter_swoop", Vector2(540.0 - side * 640.0, 120.0), {side = side}))
 		"heli":
-			var n := 1 if Game.level < 3 else 2
+			var n := mini(2, (1 if Game.level < 3 else 2) + extra)
 			for i in n:
 				var x := 540.0 if n == 1 else 300.0 + i * 480.0
 				spawn("heli", Vector2(x, -120.0), {y = randf_range(300.0, 600.0), stay = 6.0, exit = -1.0 if x < 540.0 else 1.0})
 		"truck":
-			for i in 2:
+			for i in 2 + extra:
 				_later(i * 1.2, spawn.bind("truck", Vector2(randf_range(gx[0], gx[1]), -100.0)))
 		"tank":
 			for i in 2:
